@@ -1,0 +1,7 @@
+name: PluginPractice
+version: '1.0-SNAPSHOT'
+main: org.example.christian.pluginPractice.PluginPractice
+api-version: '1.21'
+commands:
+  give:
+    description: Gives a player a material

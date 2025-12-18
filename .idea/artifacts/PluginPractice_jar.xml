@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="PluginPractice:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/PluginPractice_jar</output-path>
+    <root id="archive" name="PluginPractice.jar">
+      <element id="module-output" name="PluginPractice.main" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/plugin.yml" />
+    </root>
+  </artifact>
+</component>
